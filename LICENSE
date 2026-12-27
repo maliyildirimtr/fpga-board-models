@@ -1,0 +1,41 @@
+Mali Academy FPGA board models / Mali Academy FPGA kart modelleri
+Copyright (c) 2026 Mehmet Ali Yıldırım (Mali Academy, https://maliacademy.com)
+
+Models and code in this repository have separate licences.
+Bu depodaki modellerin ve kodun lisansı ayrıdır.
+
+1. MODELS / MODELLER: *.blend, *.glb, *.svg, *.jpg, *.png in this repository, and the
+   board models built from it (models/{de2,de1soc,de10lite,basys3,nexysa7,genesys2,
+   artyz7,pynqz2,tangnano9k,de2115,de0cv,de10nano,artya7,zyboz7}.glb) and the module
+   models (models/pmods/*.glb)
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/legalcode
+   SPDX-License-Identifier: CC-BY-4.0
+
+   Suggested credit / Önerilen atıf:
+   "FPGA board model by Mehmet Ali Yıldırım (Mali Academy, maliacademy.com), CC BY 4.0"
+
+2. CODE / KOD: *.py, *.sh, *.cjs in this repository
+   SPDX-License-Identifier: MIT
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+3. NAMES / ADLAR: board, chip and company names belong to their owners and only say
+   what is modelled. These licences give no right to them. The models are not made,
+   sponsored or approved by the board makers.
